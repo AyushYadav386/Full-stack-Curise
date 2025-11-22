@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Voyager</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1>Voyager Dashboard</h1>
+            <button id="logout-button">Logout</button>
+        </header>
+        <main>
+            <section class="item-section">
+                <h2>Catering Menu</h2>
+                <div id="catering-items" class="item-grid"></div>
+            </section>
+            <section class="item-section">
+                <h2>Stationery & Gifts</h2>
+                <div id="stationery-items" class="item-grid"></div>
+            </section>
+            <section class="booking-section">
+                <h2>Book Services & Activities</h2>
+                <div class="booking-grid">
+                    <div class="booking-card">
+                        <img src="assets/images/salon.jpg" alt="Beauty Salon" class="item-image">
+                        <h3>Beauty Salon</h3>
+                        <p>Schedule a relaxing treatment.</p>
+                        <input type="datetime-local" id="salon-time">
+                        <button id="book-salon-btn">Book Appointment</button>
+                    </div>
+                    <div class="booking-card">
+                        <img src="assets/images/fitness.jpg" alt="Fitness Center" class="item-image">
+                        <h3>Fitness Center</h3>
+                        <p>Reserve your workout time.</p>
+                        <input type="datetime-local" id="fitness-time">
+                        <button id="book-fitness-btn">Book Time Slot</button>
+                    </div>
+                    <div class="booking-card">
+                        <img src="assets/images/movies.jpg" alt="Movie Theater" class="item-image">
+                        <h3>Resort-Movies</h3>
+                        <p>Book tickets for the latest films.</p>
+                        <select id="movie-select">
+                            <option value="Ocean's Adventure">Ocean's Adventure</option>
+                            <option value="Star Voyager">Star Voyager</option>
+                        </select>
+                        <button id="book-movie-btn">Book Tickets</button>
+                    </div>
+                    <div class="booking-card">
+                        <img src="assets/images/party-hall.jpg" alt="Party Hall" class="item-image">
+                        <h3>Party Hall</h3>
+                        <p>Host your event in one of our beautiful halls.</p>
+                        <select id="party-hall-select">
+                            <option value="Birthday Party">Birthday Party</option>
+                            <option value="Wedding Party">Wedding Party</option>
+                            <option value="Engagement Party">Engagement Party</option>
+                            <option value="Business Party">Business Party</option>
+                            <option value="Get-Together">Get-Together</option>
+                        </select>
+                        <button id="book-party-hall-btn">Book Hall</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.6.8/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.8/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.8/firebase-firestore.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/voyager/ordering.js"></script>
+    <script src="js/voyager/booking.js"></script>
+</body>
+</html>

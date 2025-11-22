@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Dashboard</title>
+    <link rel="stylesheet" href="/assets/css/style.css"> </head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1 id="dashboard-title">Staff Dashboard</h1>
+            <button id="logout-button">Logout</button>
+        </header>
+
+        <main>
+            <section id="catering-orders-section" class="hidden">
+                <h2>Pending Catering Orders</h2>
+                <div id="catering-orders-list" class="order-list">
+                    </div>
+            </section>
+
+            <section id="stationery-orders-section" class="hidden">
+                <h2>Pending Stationery Orders</h2>
+                <div id="stationery-orders-list" class="order-list">
+                    </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.6.8/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.8/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.8/firebase-firestore.js"></script>
+
+    <script src="../js/firebase-config.js"></script> <script src="../js/views/headCookView.js"></script> </body>
+</html>

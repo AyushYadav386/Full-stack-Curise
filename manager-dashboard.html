@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manager Dashboard</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1>Manager Dashboard</h1>
+            <button id="logout-button">Logout</button>
+        </header>
+
+        <main class="manager-content">
+            <div class="card">
+                <h2>Beauty Salon Bookings</h2>
+                <ul id="salon-bookings-list" class="booking-list">
+                    </ul>
+            </div>
+
+            <div class="card">
+                <h2>Fitness Center Bookings</h2>
+                <ul id="fitness-bookings-list" class="booking-list">
+                    </ul>
+            </div>
+
+            <div class="card">
+                <h2>Resort-Movie Bookings</h2>
+                <ul id="movie-bookings-list" class="booking-list">
+                    </ul>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.6.8/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.8/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.8/firebase-firestore.js"></script>
+
+    <script src="js/firebase-config.js"></script>
+    <script src="js/views/managerView.js"></script>
+</body>
+</html>
